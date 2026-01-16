@@ -1,0 +1,9 @@
+Starting Mednafen 1.22.2
+ Build information:
+   Compiled with gcc 9.3.0
+   Compiled against zlib 1.2.11, running with zlib 1.2.11(flags=0x000000a9)
+   Compiled against SDL 2.0.10(hg-12952:bc90ce38f1e2), running with SDL 2.0.10(hg-12952:bc90ce38f1e2)
+   Running with libsndfile-1.0.28
+ Base directory: /cs2110/.mednafen
+error: XDG_RUNTIME_DIR not set in the environment.
+Could not initialize SDL: No available video device
